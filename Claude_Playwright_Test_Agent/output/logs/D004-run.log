@@ -1,0 +1,50 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261110162516
+Username: AzureAD\AbhishekBanerjee
+RunAs User: AzureAD\AbhishekBanerjee
+Configuration Name: 
+Machine: PSDLAP104 (Microsoft Windows NT 10.0.26200.0)
+Host Application: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -NoExit -Command Start-Transcript -Path output\logs\D004-run.log -Force; $s = Read-Host -AsSecureString 'Enter TEST_PASSWORD for D004'; $env:TEST_PASSWORD = [Runtime.InteropServices.Marshal]::PtrToStringAuto([Runtime.InteropServices.Marshal]::SecureStringToBSTR($s)); npm run execute -- --id D004; Remove-Item Env:TEST_PASSWORD; Stop-Transcript
+Process ID: 3264
+PSVersion: 5.1.26100.9711
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.9711
+BuildVersion: 10.0.26100.9711
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Transcript started, output file is output\logs\D004-run.log
+
+    attachment #1: failure-screenshot (image/png) ──────────────────────────────────────────────────
+    output\test-artifacts\replay-Dataset-D004-Microsoft-Edge\failure.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    output\test-artifacts\replay-Dataset-D004-Microsoft-Edge\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: video (video/webm) ──────────────────────────────────────────────────────────────
+    output\test-artifacts\replay-Dataset-D004-Microsoft-Edge\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: output\test-artifacts\replay-Dataset-D004-Microsoft-Edge\error-context.md
+
+    attachment #5: trace (application/zip) ─────────────────────────────────────────────────────────
+    output\test-artifacts\replay-Dataset-D004-Microsoft-Edge\trace.zip
+    Usage:
+
+        npx playwright show-trace output\test-artifacts\replay-Dataset-D004-Microsoft-Edge\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  1 failed
+    [Microsoft Edge] › playwright\tests\replay.spec.ts:4:23 › Dataset: D004 ────────────────────────
+Excel report created: output/reports/QA_Execution_Report_2026-11-10T10-55-47-017Z.xlsx
+Data sets: 4; executions: 5; potential defects: 2
+**********************
+Windows PowerShell transcript end
+End time: 20261110162547
+**********************

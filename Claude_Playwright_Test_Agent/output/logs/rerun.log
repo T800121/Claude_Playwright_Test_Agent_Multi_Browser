@@ -1,0 +1,58 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261110161159
+Username: AzureAD\AbhishekBanerjee
+RunAs User: AzureAD\AbhishekBanerjee
+Configuration Name: 
+Machine: PSDLAP104 (Microsoft Windows NT 10.0.26200.0)
+Host Application: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -NoExit -Command Start-Transcript -Path output\logs\rerun.log -Force; $s = Read-Host Enter TEST_PASSWORD for the test account (not saved) -AsSecureString; $env:TEST_PASSWORD = [Runtime.InteropServices.Marshal]::PtrToStringAuto([Runtime.InteropServices.Marshal]::SecureStringToBSTR($s)); npm run execute; Stop-Transcript
+Process ID: 20360
+PSVersion: 5.1.26100.9711
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.9711
+BuildVersion: 10.0.26100.9711
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Transcript started, output file is output\logs\rerun.log
+not : The term 'not' is not recognized as the name of a cmdlet, function, script file, or operable program. Check the 
+spelling of the name, or if a path was included, verify that the path is correct and try again.
+At line:1 char:111
++ ...  $s = Read-Host Enter TEST_PASSWORD for the test account (not saved)  ...
++                                                               ~~~
+    + CategoryInfo          : ObjectNotFound: (not:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+not : The term 'not' is not recognized as the name of a cmdlet, function, script file, or operable program. Check the
+spelling of the name, or if a path was included, verify that the path is correct and try again.
+At line:1 char:111
++ ...  $s = Read-Host Enter TEST_PASSWORD for the test account (not saved)  ...
++                                                               ~~~
+    + CategoryInfo          : ObjectNotFound: (not:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+Exception calling "SecureStringToBSTR" with "1" argument(s): "Value cannot be null.
+Parameter name: s"
+At line:1 char:139
++ ... cureString; $env:TEST_PASSWORD = [Runtime.InteropServices.Marshal]::P ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:) [], MethodInvocationException
+    + FullyQualifiedErrorId : ArgumentNullException
+Exception calling "SecureStringToBSTR" with "1" argument(s): "Value cannot be null.
+Parameter name: s"
+At line:1 char:139
++ ... cureString; $env:TEST_PASSWORD = [Runtime.InteropServices.Marshal]::P ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:) [], MethodInvocationException
+    + FullyQualifiedErrorId : ArgumentNullException
+
+
+> claude-playwright-test-agent@1.1.0 execute
+> node scripts/run-dataset.mjs
+
+Usage: npm run execute -- --id D001
+**********************
+Windows PowerShell transcript end
+End time: 20261110161201
+**********************

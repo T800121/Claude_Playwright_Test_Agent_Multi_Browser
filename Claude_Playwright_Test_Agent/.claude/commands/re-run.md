@@ -1,0 +1,1 @@
+Delegate this workflow to the `re-run` subagent. Collect one new data set, save it to Excel, then run `npm run execute -- --id <ID>`; the script asks which browser to use for that execution. Report the result and ask whether I have another. Stop when I say no more data. Then generate the detailed Excel report.

@@ -1,0 +1,50 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261112114939
+Username: AzureAD\AbhishekBanerjee
+RunAs User: AzureAD\AbhishekBanerjee
+Configuration Name: 
+Machine: PSDLAP104 (Microsoft Windows NT 10.0.26200.0)
+Host Application: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -NoExit -Command Start-Transcript -Path output\logs\record-20261112-114937.log -Force; npm run record; Stop-Transcript
+Process ID: 21408
+PSVersion: 5.1.26100.9711
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.9711
+BuildVersion: 10.0.26100.9711
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Transcript started, output file is output\logs\record-20261112-114937.log
+
+> claude-playwright-test-agent@1.1.0 record
+> node scripts/record.mjs
+
+
+=== Browser test recording ===
+1) Enter the website URL (including https://): https://demowebshop.tricentis.com/
+
+2) Choose the browser for this recording:
+   1. Google Chrome
+   2. Microsoft Edge
+   3. Mozilla Firefox
+   4. Safari (Playwright WebKit)
+Enter 1, 2, 3, or 4: 2
+
+Website: https://demowebshop.tricentis.com/
+Selected browser: Microsoft Edge
+Note: Playwright Codegen uses its Chromium engine for recording. During re-run, the agent will use the selected installe
+d Chrome/Edge browser channel.
+
+Perform your test actions in the opened browser. Close the Codegen Inspector/browser to stop recording.
+(node:19700) [DEP0190] DeprecationWarning: Passing args to a child process with shell option true can lead to security v
+ulnerabilities, as the arguments are not escaped, only concatenated.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+
+Recording saved: playwright/recordings/recorded.spec.ts
+Browser and URL details saved: playwright/recordings/recording-info.json
+**********************
+Windows PowerShell transcript end
+End time: 20261112115203
+**********************

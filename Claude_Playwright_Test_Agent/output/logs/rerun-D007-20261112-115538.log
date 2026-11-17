@@ -1,0 +1,50 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261112115541
+Username: AzureAD\AbhishekBanerjee
+RunAs User: AzureAD\AbhishekBanerjee
+Configuration Name: 
+Machine: PSDLAP104 (Microsoft Windows NT 10.0.26200.0)
+Host Application: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -NoExit -Command $env:TEST_PASSWORD='1234567890'; Start-Transcript -Path output\logs\rerun-D007-20261112-115538.log -Force; npm run execute -- --id D007; Stop-Transcript
+Process ID: 5432
+PSVersion: 5.1.26100.9711
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.9711
+BuildVersion: 10.0.26100.9711
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Transcript started, output file is output\logs\rerun-D007-20261112-115538.log
+
+> claude-playwright-test-agent@1.1.0 execute
+> node scripts/run-dataset.mjs --id D007
+
+
+=== Re-run dataset D007 ===
+Choose the browser for this execution:
+  1. Google Chrome
+  2. Microsoft Edge
+  3. Mozilla Firefox
+  4. Safari (Playwright WebKit)
+Enter 1, 2, 3, or 4: 2
+
+Executing D007 in Microsoft Edge...
+(node:7808) [DEP0190] DeprecationWarning: Passing args to a child process with shell option true can lead to security vu
+lnerabilities, as the arguments are not escaped, only concatenated.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+
+Running 1 test using 1 worker
+
+(node:15984) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+     1 [Microsoft Edge] › playwright\tests\replay.spec.ts:4:23 › Dataset: D007
+  ✓  1 [Microsoft Edge] › playwright\tests\replay.spec.ts:4:23 › Dataset: D007 (8.7s)
+  1 passed (12.7s)
+Excel report created: output/reports/QA_Execution_Report_2026-11-12T06-26-02-525Z.xlsx
+Data sets: 7; executions: 8; potential defects: 2
+**********************
+Windows PowerShell transcript end
+End time: 20261112115602
+**********************

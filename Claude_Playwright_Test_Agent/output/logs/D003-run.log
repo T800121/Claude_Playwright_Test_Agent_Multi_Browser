@@ -1,0 +1,50 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261110161448
+Username: AzureAD\AbhishekBanerjee
+RunAs User: AzureAD\AbhishekBanerjee
+Configuration Name: 
+Machine: PSDLAP104 (Microsoft Windows NT 10.0.26200.0)
+Host Application: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -NoExit -EncodedCommand UwB0AGEAcgB0AC0AVAByAGEAbgBzAGMAcgBpAHAAdAAgAC0AUABhAHQAaAAgACcAbwB1AHQAcAB1AHQAXABsAG8AZwBzAFwARAAwADAAMwAtAHIAdQBuAC4AbABvAGcAJwAgAC0ARgBvAHIAYwBlAAoAVwByAGkAdABlAC0ASABvAHMAdAAgACcAQwBoAHIAbwBtAGUAIABpAHMAIABOAE8AVAAgAGkAbgBzAHQAYQBsAGwAZQBkACAALQAgAGMAaABvAG8AcwBlACAAMgAgACgARQBkAGcAZQApACwAIAAzACAAKABGAGkAcgBlAGYAbwB4ACkAIABvAHIAIAA0ACAAKABTAGEAZgBhAHIAaQAvAFcAZQBiAEsAaQB0ACkALgAnACAALQBGAG8AcgBlAGcAcgBvAHUAbgBkAEMAbwBsAG8AcgAgAFkAZQBsAGwAbwB3AAoAJABzACAAPQAgAFIAZQBhAGQALQBIAG8AcwB0ACAALQBQAHIAbwBtAHAAdAAgACcARQBuAHQAZQByACAAVABFAFMAVABfAFAAQQBTAFMAVwBPAFIARAAgAGYAbwByACAAdABoAGUAIAB0AGUAcwB0ACAAYQBjAGMAbwB1AG4AdAAgACgAaABpAGQAZABlAG4ALAAgAG4AbwB0ACAAcwBhAHYAZQBkACkAJwAgAC0AQQBzAFMAZQBjAHUAcgBlAFMAdAByAGkAbgBnAAoAJABlAG4AdgA6AFQARQBTAFQAXwBQAEEAUwBTAFcATwBSAEQAIAA9ACAAWwBSAHUAbgB0AGkAbQBlAC4ASQBuAHQAZQByAG8AcABTAGUAcgB2AGkAYwBlAHMALgBNAGEAcgBzAGgAYQBsAF0AOgA6AFAAdAByAFQAbwBTAHQAcgBpAG4AZwBBAHUAdABvACgAWwBSAHUAbgB0AGkAbQBlAC4ASQBuAHQAZQByAG8AcABTAGUAcgB2AGkAYwBlAHMALgBNAGEAcgBzAGgAYQBsAF0AOgA6AFMAZQBjAHUAcgBlAFMAdAByAGkAbgBnAFQAbwBCAFMAVABSACgAJABzACkAKQAKAG4AcABtACAAcgB1AG4AIABlAHgAZQBjAHUAdABlACAALQAtACAALQAtAGkAZAAgAEQAMAAwADMACgBTAHQAbwBwAC0AVAByAGEAbgBzAGMAcgBpAHAAdAA=
+Process ID: 15860
+PSVersion: 5.1.26100.9711
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.9711
+BuildVersion: 10.0.26100.9711
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Transcript started, output file is output\logs\D003-run.log
+Chrome is NOT installed - choose 2 (Edge), 3 (Firefox) or 4 (Safari/WebKit).
+> claude-playwright-test-agent@1.1.0 execute
+> node scripts/run-dataset.mjs --id D003
+
+
+=== Re-run dataset D003 ===
+Choose the browser for this execution:
+  1. Google Chrome
+  2. Microsoft Edge
+  3. Mozilla Firefox
+  4. Safari (Playwright WebKit)
+Enter 1, 2, 3, or 4: 2
+
+Executing D003 in Microsoft Edge...
+(node:17144) [DEP0190] DeprecationWarning: Passing args to a child process with shell option true can lead to security v
+ulnerabilities, as the arguments are not escaped, only concatenated.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+
+Running 1 test using 1 worker
+
+(node:5548) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+     1 [Microsoft Edge] › playwright\tests\replay.spec.ts:4:23 › Dataset: D003
+  ✓  1 [Microsoft Edge] › playwright\tests\replay.spec.ts:4:23 › Dataset: D003 (43.6s)
+  1 passed (46.0s)
+Excel report created: output/reports/QA_Execution_Report_2026-11-10T10-45-52-395Z.xlsx
+Data sets: 3; executions: 4; potential defects: 1
+**********************
+Windows PowerShell transcript end
+End time: 20261110161552
+**********************

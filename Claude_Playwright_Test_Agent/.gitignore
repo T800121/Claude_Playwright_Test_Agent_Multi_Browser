@@ -1,0 +1,1 @@
+node_modules/\ndist/\n.env\noutput/*\n!output/.gitkeep\ntest-data/*.xlsx\n!test-data/.gitkeep\n

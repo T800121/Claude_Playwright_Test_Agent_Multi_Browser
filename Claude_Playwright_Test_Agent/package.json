@@ -1,0 +1,22 @@
+{
+  "name": "claude-playwright-test-agent",
+  "version": "1.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "record": "node scripts/record.mjs",
+    "template": "node scripts/create-template.mjs",
+    "add-data": "node scripts/add-dataset.mjs",
+    "execute": "node scripts/run-dataset.mjs",
+    "test": "playwright test",
+    "report": "tsx scripts/build-report.ts",
+    "install:browsers": "playwright install chromium firefox webkit",
+    "install:branded": "playwright install chrome msedge"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.56.1",
+    "@types/node": "^22.15.0",
+    "exceljs": "^4.4.0",
+    "typescript": "^5.8.3"
+  }
+}

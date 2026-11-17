@@ -1,0 +1,8 @@
+{
+  "url": "https://demowebshop.tricentis.com/",
+  "browser": "edge",
+  "browserLabel": "Microsoft Edge",
+  "recordingEngine": "chromium",
+  "startedAt": "2026-11-12T06:19:56.349Z",
+  "note": "Playwright Codegen records with the Chromium engine. The re-run step can target the installed branded Chrome or Edge channel."
+}

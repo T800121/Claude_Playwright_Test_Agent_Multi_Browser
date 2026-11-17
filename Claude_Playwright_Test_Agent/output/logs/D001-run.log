@@ -1,0 +1,51 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261110155632
+Username: AzureAD\AbhishekBanerjee
+RunAs User: AzureAD\AbhishekBanerjee
+Configuration Name: 
+Machine: PSDLAP104 (Microsoft Windows NT 10.0.26200.0)
+Host Application: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -NoExit -Command Start-Transcript -Path 'output\logs\D001-run.log' -Force; $env:TEST_PASSWORD = 'DummyPass123!'; npm run execute -- --id D001; Stop-Transcript
+Process ID: 19688
+PSVersion: 5.1.26100.9711
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.9711
+BuildVersion: 10.0.26100.9711
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Transcript started, output file is output\logs\D001-run.log
+
+Running 1 test using 1 worker
+
+(node:21388) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+     1 [Google Chrome] › playwright\tests\replay.spec.ts:4:23 › Dataset: D001
+  ✘  1 [Google Chrome] › playwright\tests\replay.spec.ts:4:23 › Dataset: D001 (2ms)
+
+  1) [Google Chrome] › playwright\tests\replay.spec.ts:4:23 › Dataset: D001 ────────────────────────
+
+    Error: browserType.launch: Chromium distribution 'chrome' is not found at C:\Users\AbhishekBanerjee\AppData\Local\Go
+ogle\Chrome\Application\chrome.exe
+    Run "npx playwright install chrome"
+
+    Error Context: output\test-artifacts\replay-Dataset-D001-Google-Chrome\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    output\test-artifacts\replay-Dataset-D001-Google-Chrome\trace.zip
+    Usage:
+
+        npx playwright show-trace output\test-artifacts\replay-Dataset-D001-Google-Chrome\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  1 failed
+    [Google Chrome] › playwright\tests\replay.spec.ts:4:23 › Dataset: D001 ─────────────────────────
+Excel report created: output/reports/QA_Execution_Report_2026-11-10T10-26-42-275Z.xlsx
+Data sets: 1; executions: 1; potential defects: 1
+**********************
+Windows PowerShell transcript end
+End time: 20261110155642
+**********************

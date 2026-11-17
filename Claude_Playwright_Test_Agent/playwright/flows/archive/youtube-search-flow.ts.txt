@@ -1,0 +1,33 @@
+import { expect, type Page } from "@playwright/test";
+
+/**
+ * Parameterized from playwright/recordings/recorded.spec.ts (raw recording preserved there).
+ * Site: https://www.youtube.com/  (recorded for Microsoft Edge via Chromium Codegen)
+ * Flow: Search YouTube for a query.
+ *
+ * Payload fields:
+ *   - searchQuery (string, required): text typed into the Search box.
+ * expectedResult:
+ *   - "at least 1 video visible" => results page opens for the query and at least one
+ *     video result is visible.
+ */
+export async function runRecordedFlow(
+  page: Page,
+  payload: Record<string, unknown>,
+  _expectedResult: string,
+): Promise<string | void> {
+  const searchQuery = String(payload.searchQuery ?? "").trim();
+  if (!searchQuery) throw new Error("Dataset payload is missing the required 'searchQuery' field.");
+
+  await page.goto("https://www.youtube.com/");
+  const search = page.getByRole("combobox", { name: "Search" });
+  await search.click();
+  await search.fill(searchQuery);
+  await search.press("Enter");
+
+  await expect(page, "Expected the search results page").toHaveURL(/\/results\?search_query=/);
+  const videos = page.locator("ytd-video-renderer");
+  await expect(videos.first(), "Expected at least 1 video result to be visible").toBeVisible({ timeout: 20_000 });
+  const count = await videos.count();
+  return `${count} video result(s) visible for "${searchQuery}"`;
+}

@@ -1,0 +1,82 @@
+[
+  {
+    "id": "D001",
+    "browser": "Google Chrome",
+    "status": "failed",
+    "durationMs": 2,
+    "error": "Error: browserType.launch: Chromium distribution 'chrome' is not found at C:\\Users\\AbhishekBanerjee\\AppData\\Local\\Google\\Chrome\\Application\\chrome.exe\nRun \"npx playwright install chrome\"",
+    "actualResult": "",
+    "evidence": "C:\\Users\\AbhishekBanerjee\\Downloads\\Claude_Playwright_Test_Agent_Multi_Browser\\Claude_Playwright_Test_Agent\\output\\test-artifacts\\replay-Dataset-D001-Google-Chrome\\error-context.md; C:\\Users\\AbhishekBanerjee\\Downloads\\Claude_Playwright_Test_Agent_Multi_Browser\\Claude_Playwright_Test_Agent\\output\\test-artifacts\\replay-Dataset-D001-Google-Chrome\\trace.zip",
+    "executedAt": "2026-11-10T10:26:42.225Z"
+  },
+  {
+    "id": "D001",
+    "browser": "Microsoft Edge",
+    "status": "passed",
+    "durationMs": 10140,
+    "error": "",
+    "actualResult": "Login was unsuccessful message shown",
+    "evidence": "",
+    "executedAt": "2026-11-10T10:28:24.912Z"
+  },
+  {
+    "id": "D002",
+    "browser": "Microsoft Edge",
+    "status": "passed",
+    "durationMs": 6544,
+    "error": "",
+    "actualResult": "Login was unsuccessful message shown",
+    "evidence": "",
+    "executedAt": "2026-11-10T10:30:58.247Z"
+  },
+  {
+    "id": "D003",
+    "browser": "Microsoft Edge",
+    "status": "passed",
+    "durationMs": 43602,
+    "error": "",
+    "actualResult": "Login was unsuccessful message shown",
+    "evidence": "",
+    "executedAt": "2026-11-10T10:45:52.003Z"
+  },
+  {
+    "id": "D004",
+    "browser": "Microsoft Edge",
+    "status": "failed",
+    "durationMs": 12234,
+    "error": "Error: Email already exists — use a unique email\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeHidden\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByText('The specified email already exists')\nExpected: hidden\nReceived: visible\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Email already exists — use a unique email getByText('The specified email already exists') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByText('The specified email already exists')\u001b[22m\n\u001b[2m    13 × locator resolved to <li>The specified email already exists</li>\u001b[22m\n\u001b[2m       - unexpected value \"visible\"\u001b[22m\n",
+    "actualResult": "",
+    "evidence": "C:\\Users\\AbhishekBanerjee\\Downloads\\Claude_Playwright_Test_Agent_Multi_Browser\\Claude_Playwright_Test_Agent\\output\\test-artifacts\\replay-Dataset-D004-Microsoft-Edge\\failure.png; C:\\Users\\AbhishekBanerjee\\Downloads\\Claude_Playwright_Test_Agent_Multi_Browser\\Claude_Playwright_Test_Agent\\output\\test-artifacts\\replay-Dataset-D004-Microsoft-Edge\\test-failed-1.png; C:\\Users\\AbhishekBanerjee\\Downloads\\Claude_Playwright_Test_Agent_Multi_Browser\\Claude_Playwright_Test_Agent\\output\\test-artifacts\\replay-Dataset-D004-Microsoft-Edge\\video.webm; C:\\Users\\AbhishekBanerjee\\Downloads\\Claude_Playwright_Test_Agent_Multi_Browser\\Claude_Playwright_Test_Agent\\output\\test-artifacts\\replay-Dataset-D004-Microsoft-Edge\\error-context.md; C:\\Users\\AbhishekBanerjee\\Downloads\\Claude_Playwright_Test_Agent_Multi_Browser\\Claude_Playwright_Test_Agent\\output\\test-artifacts\\replay-Dataset-D004-Microsoft-Edge\\trace.zip",
+    "executedAt": "2026-11-10T10:55:46.948Z"
+  },
+  {
+    "id": "D005",
+    "browser": "Microsoft Edge",
+    "status": "passed",
+    "durationMs": 10773,
+    "error": "",
+    "actualResult": "2 video result(s) visible for \"basic python course\"",
+    "evidence": "",
+    "executedAt": "2026-11-10T11:07:12.287Z"
+  },
+  {
+    "id": "D006",
+    "browser": "Microsoft Edge",
+    "status": "passed",
+    "durationMs": 7257,
+    "error": "",
+    "actualResult": "Registered sskkmm@gmail.com",
+    "evidence": "",
+    "executedAt": "2026-11-10T11:35:45.183Z"
+  },
+  {
+    "id": "D007",
+    "browser": "Microsoft Edge",
+    "status": "passed",
+    "durationMs": 8715,
+    "error": "",
+    "actualResult": "Registered tt2100012345@gmail.com",
+    "evidence": "",
+    "executedAt": "2026-11-12T06:26:01.498Z"
+  }
+]
